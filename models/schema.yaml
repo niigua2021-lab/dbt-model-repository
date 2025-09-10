@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: employee
+    description: This model selects data from the employees seed.
+    columns:
+      - name: name
+        description: The full name of the employee.
+      - name: doj
+        description: The date the employee joined the company.
+      - name: dept
+        description: The department the employee works in.
